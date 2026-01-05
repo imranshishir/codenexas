@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "Code Nexas",
+      "url": "https://codenexas.com",
+      "logo": "https://codenexas.com/assets/images/logo.png",
+      "areaServed": ["Bangladesh","United States","United Arab Emirates","Malaysia"],
+      "knowsAbout": ["Software Development","Mobile App Development","Artificial Intelligence","Property Management","Rental Management","Healthcare Staffing"],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "ishishir@codenexas.com",
+        "telephone": "+16462023430",
+        "contactType": "Business"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Imran Shishir",
+      "jobTitle": "Founder & CEO – Porishodh Platform",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Code Nexas"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Porishodh",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "url": "https://codenexas.com/porishodh",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Code Nexas"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Travel Nurse Service Platform",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web, Android, iOS",
+      "url": "https://codenexas.com/travel-nurse",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Code Nexas"
+      }
+    }
+  ]
+}
