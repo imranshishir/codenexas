@@ -1,0 +1,204 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.modulemap
+**/ios/Flutter/GeneratedPluginRegistrant.swift
+**/ios/Runner/GeneratedPluginRegistrant.swift
+**/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+**/packages/flutter_tools/test/data/sample_projects/hello_world/android/.gradle
+**/packages/flutter_tools/test/data/sample_projects/hello_world/build/
+**/packages/flutter_tools/test/data/sample_projects/hello_world/ios/Flutter/Flutter.podspec
+**/packages/flutter_tools/test/data/sample_projects/hello_world_plugin/android/.gradle
+**/packages/flutter_tools/test/data/sample_projects/hello_world_plugin/build/
+**/packages/flutter_tools/test/data/sample_projects/hello_world_plugin/ios/Flutter/Flutter.podspec
+**/packages/flutter_tools/test/data/sample_projects/infinite_scroll/android/.gradle
+**/packages/flutter_tools/test/data/sample_projects/infinite_scroll/build/
+**/packages/flutter_tools/test/data/sample_projects/infinite_scroll/ios/Flutter/Flutter.podspec
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/android/.gradle
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/android/app/debug/output-metadata.json
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/build/
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/ios/Flutter/Flutter.podspec
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/ios/Flutter/Flutter.framework
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/ios/Flutter/Flutter.modulemap
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/ios/Runner/GeneratedPluginRegistrant.swift
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/android/.gradle
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/android/app/debug/output-metadata.json
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/build/
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/ios/Flutter/Flutter.podspec
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/ios/Flutter/Flutter.framework
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/ios/Flutter/Flutter.modulemap
+**/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/ios/Runner/GeneratedPluginRegistrant.swift
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*.xcconfig
+**/ios/**/*.xcworkspace
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vscode/
+**/ios/**/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.xcframework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/Flutter/.last_build_id
+**/ios/**/Flutter/flutter_assets/
+**/ios/**/GeneratedPluginRegistrant.*
+**/ios/**/xcscheme/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.modulemap
+**/ios/Flutter/GeneratedPluginRegistrant.swift
+**/ios/Flutter/ephemeralmodules.txt
+**/ios/Flutter/flutter_assets
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/local.properties
+**/ios/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.framework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/GeneratedPluginRegistrant.*
+
+# Exceptions to above rules.
+!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+!/packages/flutter_tools/test/data/sample_projects/hello_world/android/.gradle
+!/packages/flutter_tools/test/data/sample_projects/hello_world/ios/Flutter/Flutter.podspec
+!/packages/flutter_tools/test/data/sample_projects/hello_world_plugin/android/.gradle
+!/packages/flutter_tools/test/data/sample_projects/hello_world_plugin/ios/Flutter/Flutter.podspec
+!/packages/flutter_tools/test/data/sample_projects/infinite_scroll/android/.gradle
+!/packages/flutter_tools/test/data/sample_projects/infinite_scroll/ios/Flutter/Flutter.podspec
+!/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/android/.gradle
+!/packages/flutter_tools/test/data/sample_projects/profiles/hello_world/ios/Flutter/Flutter.podspec
+!/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/android/.gradle
+!/packages/flutter_tools/test/data/sample_projects/profiles/hello_world_plugin/ios/Flutter/Flutter.podspec
+
+# Web support: compile to environment provided by flutter build web (see flutter_web_plugins.dart).
+lib/generated_plugins.dart
+
+# Obfuscation related
+app.*.map.json
+
+# Exceptions to above rules.
+!/lib/generated_plugins.dart
+
+# iOS/macOS
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*.xcconfig
+**/ios/**/*.xcworkspace
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vscode/
+**/ios/**/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.xcframework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/Flutter/.last_build_id
+**/ios/**/Flutter/flutter_assets/
+**/ios/**/GeneratedPluginRegistrant.*
+**/ios/**/xcscheme/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.modulemap
+**/ios/Flutter/GeneratedPluginRegistrant.swift
+**/ios/Flutter/ephemeralmodules.txt
+**/ios/Flutter/flutter_assets
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/local.properties
+**/ios/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.framework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/GeneratedPluginRegistrant.*
+**/ios/Runner/Pods/
+
+# macOS
+**/macOS/Flutter/GeneratedPluginRegistrant.swift
+**/macOS/Flutter/Flutter-Debug.xcconfig
+**/macOS/Flutter/Flutter-Release.xcconfig
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+
+# iOS/macOS
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*.xcconfig
+**/ios/**/*.xcworkspace
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vscode/
+**/ios/**/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.xcframework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/Flutter/.last_build_id
+**/ios/**/Flutter/flutter_assets/
+**/ios/**/GeneratedPluginRegistrant.*
+**/ios/**/xcscheme/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.modulemap
+**/ios/Flutter/GeneratedPluginRegistrant.swift
+**/ios/Flutter/ephemeralmodules.sh
+**/ios/Flutter/flutter_assets
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/local.properties
+**/ios/Flutter/Flutter.podspec
+**/ios/**/Flutter/Flutter.framework
+**/ios/**/Flutter/Flutter.modulemap
+**/ios/**/GeneratedPluginRegistrant.*
+**/ios/Runner/Pods/
+
+# Web
+lib/generated_plugins.dart
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# iOS/macOS
+**/ios/Pods/
